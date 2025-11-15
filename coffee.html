@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">  
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+           <div class="nav-container">
+            <div class="logo">
+              
+                   <a href="coffee.html"> <h1> C<span style="color: rgba(184, 73, 32, 0.959);font-size: 50px; ">O</span>FFEE's </h1></a>               
+       
+            </div>
+               <ul class="nav-links">
+                    <li><a href="Home.html">Home</a></li>&nbsp;&nbsp;&nbsp;
+                    <li><a href="About.html">About</a> </li>                    
+                    <li><a href="Boutique.html">Boutique</a></li>
+                    <li> <a href="Blog.html">Blog </a></li>
+                    <li><a href="Contact.html">Contact</a></li>         
+              </ul>                  
+        </div>   
+        
+        <div class="container">                 
+                  <img style="background-image: url('Images/Img19.jpg'); background-size:cover; background-repeat: no-repeat; width: 100%; height: 600px; background-position: center;"> </img>   
+                   
+                  <div class="container-text">
+                      <h1 > COFFEE SHOP </h1>                      
+                       <a href="Boutique.html"><p style="padding: 5px; font: 1em sans-serif; font-size: x-large; text-align: center;">Discover a wide selection</p> </a>              
+                  </div>                  
+        </div>
+    </nav>
+
+    <br>
+
+<!-- Chosen us -->
+ <h2 style="font-size: 35px ; text-align: center;"> Why choosing us </h2> 
+            <div id="shop" class="choices">     
+               
+              <div class="choice">
+                       <img src="Images/Img42.jpg" alt="">            
+                   <div class="card-content">                
+                       <h3>Expert Guides</h3>
+                       <p>Passionate professionals</p>  
+                   </div>
+                </div>
+               
+                <div class="choice">
+                         <img src="Images/Img15.jpg" alt="">            
+                     <div class="card-content">                
+                         <h3>Premium Quality</h3>
+                         <p>Best services guaranted</p>  
+                     </div>
+                </div>
+              
+                <div class="choice">
+                        <img src="Images/Img31.jpg" alt="">            
+                     <div class="card-content">                
+                        <h3>24/7 supports</h3>
+                        <p>Always there for you</p>  
+                     </div>
+                </div>
+            </div>               
+            
+         <br>
+
+
+ <!-- Pied de page -->
+     
+     <footer>
+        <div class="footer-container"> 
+           <div class="Terms">
+               All rights reserved 
+           </div>  
+          
+           <div class="quick-links">            
+               <ul>
+                 <li><a href="Home.html">Home</a></li>&nbsp;&nbsp;&nbsp;
+                  <li><a href="About.html">About</a></li>&nbsp;&nbsp;&nbsp;
+                  <li><a href="Boutique.html">Boutique</a></li>&nbsp;&nbsp;&nbsp;&nbsp;
+                  <li><a href="Blog.html">Blog</a></li>&nbsp;&nbsp;&nbsp;
+                  <li><a href="Contact.html">Contact</a></li>&nbsp;&nbsp;&nbsp;
+           </div>
+
+           <div class="social-links">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          </div>      
+        
+        </div>
+    
+        <div class="copyright">
+            <p>&copy; 2025 Coffee's</p>
+        </div>
+    </footer>
+
+    
+    <style type="text/css">
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        .container{
+            position: relative;
+            width: 100%;
+            height: auto;  
+        }
+
+        .container img{
+            width:100% ;
+        }
+
+        .container-text h1{
+            position:  absolute;
+            color:white;
+            left: 50%;
+            top: 35%;
+            font-size: 30px;
+            transform: translate(-50%, -50%);
+        } 
+
+        .container-text p{
+            position: absolute;
+            color:white;
+            left: 50%;
+            top: 45%;
+            font-size: 30px;
+            transform: translate(-50%, -50%);
+            border-radius: 25px;
+            margin-top: 15px;
+            transition: 0.3s ease;            
+        }   
+        
+        
+    /*chosing us*/
+        .choices{
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
+        gap: 40px;
+        padding: 10px 15px;
+        margin-top: 50px;
+        margin-bottom: 100px;
+       }
+
+       .choice {
+       background: #fff;
+       padding: 100px;
+       border-radius: 5px;
+       box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+       text-align: center;       
+       }
+
+       .choice img {
+        width: 90px;
+        height: 90px;
+        border-radius: 50%;
+        object-fit: cover;
+        margin: 10px 15px;         
+       }
+
+
+   /* Footer */
+       footer {
+       background:#333;     
+       color: white;
+       padding: 5px 10px;
+      }
+ 
+      .footer-container {    
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 20px;  
+       }
+
+      .quick-links ul {
+        list-style: none;
+        display: flex;
+       }
+
+       .quick-links li {
+    margin-bottom: 10px;
+    display: inline-block;    
+       }
+
+      .quick-links ul li a:hover {
+        color: red;
+      }
+        
+      .social-links {
+        display: flex;
+        gap: 15px;
+        margin-top: 20px;
+       }
+
+       .social-links a {
+        color: white;
+        font-size: 20px;
+        transition: color 0.3s;
+       }
+
+       .social-links a:hover {
+        color: rgba(184, 73, 32, 0.959);
+       }
+
+       .copyright {
+         text-align: center;
+         margin-top: 40px;
+         padding-top: 20px;
+         border-top: 1px solid black;
+       }
+
+         
+    </style>
+     
+    <script> "./script/js"</script>
+
+    
+
+
+
+
+
+
+
+    
+</body>
+</html>

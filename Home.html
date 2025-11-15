@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">  
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+           <div class="nav-container">
+               <div class="logo">
+                   <a href="coffee.html"> <h1> C<span style="color: rgba(184, 73, 32, 0.959);font-size: 50px; ">O</span>FFEE's </h1></a>                   
+              </div>
+
+                <ul class="nav-links">
+                    <li><a href="Home.html">Home</a></li>&nbsp;&nbsp;&nbsp;
+                    <li><a href="About.html">About</a> </li>                    
+                    <li><a href="Boutique.html">Boutique</a></li>
+                    <li> <a href="Blog.html">Blog </a></li>
+                    <li><a href="Contact.html">Contact</a></li>        
+               </ul>             
+          </div>          
+    </nav>
+
+
+    <div class="heading">
+        <h1> Home </h1>
+        <p> Welcome to  coffee's shop, the most beautifull coffee.</p>
+        
+    </div>
+
+    
+    <div class="container">
+        <section class="about">
+            <div class="about-image">
+                <img src="Images/Img10.jpg" alt="">
+
+            </div>
+            <div class="about-content">
+                <h2> Coffee's shop</h2>
+                <p> At Coffee's everything we serve is crafted to delight your senses and elevate your coffee break. 
+                    We partner with passionate roasters and responsible producers to bring you a carefully curated selection 
+                    of high-quality coffees, prepared with care by our baristas. But we don’t stop at coffee — discover our 
+                    full menu of handcrafted drinks, fresh pastries, and inclusive options for all tastes and diet</p>
+                     <a href="Menu.html" class="read-more"> Daily Deal</a>
+            </div>
+      
+        </section>
+    </div>
+
+
+    <div class="container">
+        <section class="about">
+            <div class="about-image">
+                <img src="Images/Img18.jpg" alt="" width="*600px" height="400px">
+
+            </div>
+            <div class="about-content">
+                <h2> Illimited choice</h2>
+                <p> Step into the scent of roasted dreams and steaming comfort.
+                    Here, coffee isn’t just a drink — it’s a ritual, a pause, a whisper of warmth between the moments. 
+                    Here, each cup is crafted with care —from bold espressos to creamy lattes,from velvety mochas to smooth cold brews —
+                    using quality beans, sustainable choices,and a generous dose of heart.</p>
+                     <a href="Menu.html" class="read-more">Menu</a>  
+            </div>       
+        </section>
+     </div>
+
+ <!-- Pied de page -->
+     
+     <footer>
+        <div class="footer-container"> 
+           <div class="Terms">
+               All rights reserved 
+           </div>  
+          
+           <div class="quick-links">            
+               <ul>
+                  <li><a href="Home.html">Home</a></li>&nbsp;&nbsp;&nbsp;
+                  <li><a href="About.html">About</a></li>&nbsp;&nbsp;&nbsp;&nbsp;
+                  <li><a href="Boutique.html">Boutique</a></li>&nbsp;&nbsp;&nbsp;&nbsp;
+                  <li> <a href="Blog.html"></a>Blog</li>&nbsp;&nbsp;&nbsp;
+                  <li><a href="Contact.html">Contact</a></li>&nbsp;&nbsp;&nbsp;
+               </ul>
+           </div>
+
+           <div class="social-links">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          </div>      
+        
+        </div>
+    
+        <div class="copyright">
+            <p>&copy; 2025 Coffee's</p>
+        </div>
+    </footer>
+
+   <style type="style/css">
+
+
+
+
+ 
+/*conteneur présentation de la page*/
+
+
+
+.heading{
+    width: 90%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    margin: 20px auto;
+
+}
+
+.heading h1{
+    font-size: 40px;
+    color: #000;
+    margin-bottom: 25px;
+    position: relative;
+
+}
+.heading h1::after{
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 4px;
+    display: block;
+    margin: 0 auto;
+    background-color: rgba(184, 73, 32, 0.959);
+
+}
+.heading p{
+    font-size: 18px;
+    color:hsl(0, 0%, 59%);
+    margin-bottom: 35px;
+
+}
+
+.container{
+    width: 90%;
+    margin:0 auto;
+    padding: 20px 10px;
+    
+}
+
+.about{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.about-image{
+    flex: 1;
+    margin-right: 40px;
+    overflow: hidden;
+
+}
+.about-image img{
+    max-width:100% ;
+    height: auto;
+    display: block;
+    transition: 0.5s ease;
+    bottom: 15px;
+
+}
+
+.about-image:hover img{
+    transform:scale(1.2) ;
+
+}
+
+.about-content{
+ flex: 1;
+}
+
+.about-content h2{
+    font-size: 23px;
+    margin-bottom: 15px;
+    color: #333;
+
+
+}
+
+.about-content p{
+    font-size: 18px;
+    line-height: 1.5;
+    color: hsl(0, 0%, 59%);
+
+}
+
+.about-content .read-more{
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: rgba(184, 73, 32, 0.959);
+    color: #fff;
+    font-size: 19px;
+    text-decoration: none;
+    border-radius: 25px;
+    margin-top: 15px;
+    transition: 0.3s ease;
+
+}
+
+.about-content .read-more:hover{
+    background-color:rgba(184, 73, 32, 0.959);
+
+}
+
+
+/*Responsive*/
+@media screen and (max-width : 768px){
+  .heading{ 
+          padding: 0px 20px;
+  }  
+  .heading h1{
+          font-size: 36px;
+  }
+  .heading p{
+           font-size: 17px;
+           margin-bottom: 0px;
+  }.container{    
+           padding: 0px;
+  }
+  .about{ 
+        padding: 20px;
+        flex-direction: column;
+  }
+   .about-image{
+          margin-right: 0px;
+          margin-bottom: 20px;
+   }
+   .about-content p{
+          padding:0px ;
+          font-size: 16px;
+   }
+
+  .about-content .read-more{
+         font-size: 16px;
+       
+  }
+} 
+
+
+
+/*conteneur likant le home au menu*/
+ 
+/* Footer */
+footer {
+    background:#333;    
+    color: white;
+    padding: 5px 10px;
+    
+}
+
+.footer-container {    
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;  
+}
+
+.quick-links ul {
+    list-style: none;
+    display: flex;
+}
+
+.quick-links li {
+    margin-bottom: 10px;
+    display: inline-block;    
+}
+
+.quick-links ul li a:hover {
+    color: red;
+}
+        
+.social-links {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.social-links a {
+    color: white;
+    font-size: 20px;
+    transition: color 0.3s;
+}
+
+.social-links a:hover {
+    color: rgba(184, 73, 32, 0.959);
+}
+
+.copyright {
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid black;
+}
+
+
+
+    </style>
+    
+    
+     
+
+    <script> "./script/js"</script>
+
+    
+</body>
+</html>

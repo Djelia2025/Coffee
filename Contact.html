@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">  
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>   
+       <nav class="navbar">
+           <div class="nav-container">
+                <div class="logo">                
+                  <a href="coffee.html"> <h1> C<span style="color: rgba(184, 73, 32, 0.959);font-size: 50px; ">O</span>FFEE's </h1></a>                   
+                </div>
+
+                  <ul class="nav-links">
+                      <li><a href="Home.html">Home</a></li>&nbsp;&nbsp;&nbsp;
+                      <li><a href="About.html">About</a> </li>                    
+                      <li><a href="Boutique.html">Boutique</a></li>
+                      <li> <a href="Blog.html">Blog </a></li>
+                     <li><a href="Contact.html">Contact</a></li>        
+                 </ul>                             
+           </div>          
+         </nav>
+    </header>
+
+
+    <main> 
+    <!-- Section Contact-->
+         <section>
+            <div class="contact-contain">
+                <h1> Get In Touch With Us</h1>                
+
+            </div>
+            <div class="contact-icons">
+                   <ul style="color: white";>
+                      <li><i class="fas fa-map-marker-alt"></i> 3, Rue Victoir CAMARA</li> &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;
+                      <li><i class="fas fa-phone"></i> +221 78 123 22 23</li> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;
+                      <li><i class="fas fa-envelope"></i> info@Loghorizon.com</li>&nbsp;&nbsp;&nbsp;&nbsp;
+                   </ul>
+            </div>
+
+
+            <div class="contact-des">
+                <h3 style="color:rgba(227, 169, 8, 0.959);">REQUEST FOR QUOTE</h3>
+                <p> WE'RE AT YOUR DISPOSAL</p>
+            </div>
+            &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;
+
+            
+            <p>Contact us for more information or your next adventure booking</p>
+
+               <div class="contact-form">
+                   <form action="">
+                      <label for="1name">Name</label><br>
+                      <input type="text" id="fname" name="fname" placeholder="Your name.."><br>
+                    
+                      <label for="email">Email</label><br>
+                      <input type="text" id="email" name="email" placeholder="Your email.."><br>
+
+                      <label for="subject">Subject</label><br>
+                      <input type="subject" id="subject" name="subject" placeholder="Your subject.."><br>
+
+                     <label for="Message">Message</label><br>
+                     <textarea id="Message" name="Message" placeholder="Write something.." style="height:170px"></textarea><br>
+
+                      <input type="Send" value="Send">
+                   </form>
+             </div>            
+        </section>
+    </main>
+
+
+
+    <!-- Pied de page -->
+     
+    <footer>
+        <div class="footer-container"> 
+           <div class="Terms">
+               All rights reserved 
+           </div>  
+          
+           <div class="quick-links">            
+               <ul>
+                   <li><a href="Home.html">Home</a></li>&nbsp;&nbsp;&nbsp;
+                  <li><a href="About.html">About</a></li>&nbsp;&nbsp;&nbsp;
+                  <li><a href="Boutique.html">Boutique</a></li>&nbsp;&nbsp;&nbsp;&nbsp;
+                  <li><a href="Blog.html">Blog</a></li>&nbsp;&nbsp;&nbsp;
+                  <li><a href="Contact.html">Contact</a></li>&nbsp;&nbsp;&nbsp;
+               </ul>
+           </div>
+
+           <div class="social-links">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          </div>      
+        
+        </div>
+    
+        <div class="copyright">
+            <p>&copy; 2025 Coffee's</p>
+        </div>
+    </footer>
+
+    <style type="text/css">
+
+           *{  padding: 0;
+               margin: 0 ;
+               box-sizing: border-box;
+            }
+           
+        
+        /* Section Contact */
+            section{
+               padding: 50px;            
+               background: black;
+               background-size: cover;
+               background-position: center;
+               position: relative;
+               
+            }
+
+           section::before{
+              content: '';
+              position: absolute;
+              top: 0;
+              left: 0;
+              width: 100%;
+              height: 100%;
+              background-color: rgba(0, 0, 0, 0.6);
+              z-index: -1;
+           }
+
+          .contact-contain{
+             text-align: center;
+             color: white;
+             margin-top: 50px;
+          }
+
+          .contact-contain h1{
+            font-size: 40px;
+            margin-bottom: 10px;
+          }
+
+          .contact-contain p{
+             font-size: 20px;
+          }
+
+          .contact-des{
+            text-align: center;
+            color: white;
+            margin-top: 50px;
+          }
+
+          .contact-des h3{
+            font-size: 30px;
+            margin-bottom: 30px;
+          }
+
+          .contact-des p{
+            font-size: 18px;
+           }
+
+          .contact-form{
+             max-width: 500px;
+             margin: 30px auto;
+             background-color: rgba(255, 255, 255, 0.9);
+             padding: 20px;
+             border-radius: 8px;
+             
+           
+         }
+
+         .contact-form label{
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+         }
+
+          .contact-form input[type="text"],
+          .contact-form textarea{
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+         }
+
+          .contact-form input[type="Send"]{
+            background-color: #e3a908;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            justify-content: center;
+          }
+
+          .contact-form input[type="Send"]:hover{
+           background-color: #c48807;
+         
+          }
+
+          .contact-icons{
+         
+           display: flex;
+           justify-content: center;
+           list-style: none;
+                 
+          }
+          .contact-icons ul li{
+           flex-direction: row;
+            
+                  
+          }
+          .contact-icons li{     
+          display: inline-block;
+          }
+
+       /* Footer */
+          footer {
+          background:#333;    
+          color: white;
+          padding: 5px 10px;
+          
+         }
+
+         .footer-container {    
+         display: flex;
+         justify-content: space-between;
+         align-items: center;
+         max-width: 1200px;
+         margin: 0 auto;
+         padding: 0 20px;  
+         }
+
+        .quick-links ul {
+         list-style: none;
+         display: flex;
+         }
+
+         .quick-links li {
+         margin-bottom: 10px;
+         display: inline-block;    
+        }
+
+       .quick-links ul li a:hover {
+        color: red; 
+        }
+        
+       .social-links {
+       display: flex;
+       gap: 15px;
+       margin-top: 20px;
+       }
+
+      .social-links a {
+      color: white;
+      font-size: 20px;
+      transition: color 0.3s;
+      }
+
+      .social-links a:hover {
+      color: rgba(184, 73, 32, 0.959);
+      }
+
+     .copyright {
+      text-align: center;
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 1px solid black;
+     }
+
+
+
+     </style>
+
+    
+     
+
+    <script> "./script/js"</script>
+    
+</body>
+</html>
